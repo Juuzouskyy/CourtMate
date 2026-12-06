@@ -1,0 +1,8 @@
+- [ ] Configure dependencies in `libs.versions.toml` and `app/build.gradle.kts` for Jetpack Compose & Material 3
+- [ ] Create data models (`User`, `Court`, `Schedule`, `Booking`, `Payment`, `Notification`)
+- [ ] Implement `CourtMateRepository` with mock data and persistent state (Firestore schema simulation)
+- [ ] Create Authentication screens (Splash, Login, Register)
+- [ ] Create Customer workflow screens (Dashboard, Court List, Court Detail, Schedule, Confirmation, Payment, Upload Proof, History, Profile)
+- [ ] Create Admin workflow screens (Admin Dashboard, Manage Courts, Add/Edit Court, Manage Schedule, Booking List, Verify Payment, Revenue Report, Admin Profile)
+- [ ] Implement Navigation graph and wire up `MainActivity`
+- [ ] Build project and verify compilation (`gradle_build`)

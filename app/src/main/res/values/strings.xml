@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">CourtMate</string>
+    <string name="app_subtitle">Pemesanan &amp; Manajemen Lapangan Badminton</string>
+    <string name="login_title">Selamat Datang di CourtMate</string>
+    <string name="login_subtitle">Silakan login untuk melanjutkan</string>
+    <string name="btn_login">Login</string>
+    <string name="btn_register">Register</string>
+    <string name="btn_logout">Logout</string>
+    <string name="btn_confirm">Konfirmasi</string>
+    <string name="btn_cancel">Batal</string>
+    <string name="btn_delete">Hapus</string>
+    <string name="btn_save">Simpan</string>
+    <string name="btn_submit_payment">Kirim Bukti Pembayaran</string>
+    <string name="msg_empty_courts">Belum ada lapangan tersedia.</string>
+    <string name="msg_empty_bookings">Belum ada riwayat booking.</string>
+    <string name="msg_empty_notifications">Belum ada notifikasi.</string>
+    <string name="msg_confirm_delete">Apakah Anda yakin ingin menghapus item ini?</string>
+</resources>
